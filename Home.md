@@ -87,7 +87,7 @@ Status symbols:
 | Fuzzy overlay | 🟩 |
 | Weights of evidence | 🟩 |
 | MLP (multilayer perceptron) | 🟦 |
-| CNN (convolutional neural networks) with sliding windows (multilayer perceptron) | 🟦 |
+| CNN (convolutional neural networks) with sliding windows | 🟦 |
 | Logistic regression | 🟦 |
 | Random forest (regr+cls) | 🟦 |
 | Gradient boosting (regr+csl) | 🟦 |
@@ -101,7 +101,7 @@ Status symbols:
 | AUC | 🟩 |
 | Plot ROC curve | 🟩 |
 | Plot success rate | 🟩 |
-| Plot confusion matrix | 🟥 |
+| Plot confusion matrix | 🟩 |
 | Regression metrics | 🟦 |
 | Classification metrics | 🟦 |
 | PA plot | 🟩 |
