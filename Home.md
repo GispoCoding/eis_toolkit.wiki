@@ -51,10 +51,10 @@ Status symbols:
 | K-means clustering | 🟩 |
 | DBSCAN | 🟩 |
 | Descriptive statistics | 🟩 |
-| Statistical hypothesis tests | 🟦 |
+| Statistical hypothesis tests | 🟩 |
 | Basic plots (scatter, line, bar, hist, kde, ecdf, heatmap, pairplot, regrplot) | 🟩 |
 | Parallel coordinates plot | 🟩 |
-| Feature importance | 🟦 |
+| Feature importance | 🟩 |
 
 
 ## Data transformations
