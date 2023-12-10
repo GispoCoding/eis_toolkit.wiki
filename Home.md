@@ -19,8 +19,8 @@ Status symbols:
 | Extract values from raster | 🟩 |  
 | Reclassify raster | 🟦 |  
 | Create constant raster | 🟩 |  
-| Unique conditions grid | 🟦 |  
-| Distance to anomaly | 🟥 | 
+| Unique conditions grid | 🟩 |  
+| Distance to anomaly | 🟦 | 
 
 
 ## Vector processing
@@ -32,8 +32,8 @@ Status symbols:
 | Interpolation - kriging | 🟩 |
 | Density computation | 🟩 |
 | Distance computation | 🟩 |
-| Calculate geometry | 🟥 |
-| Extract shared lines | 🟥 |
+| Calculate geometry | 🟦 |
+| Extract shared lines | 🟩 |
 | Cell-based association | 🟩 |
 | Rasterize | 🟩 |
 
@@ -67,8 +67,8 @@ Status symbols:
 | Min-max | 🟩 |
 | Z-score normalize | 🟩 |
 | Clip transform | 🟩 |
-| One-hot encode | 🟥 |
-| CoDa | 🟥 |
+| One-hot encode | 🟩 |
+| CoDa | 🟦 |
 
 
 ## Training data tools
@@ -77,7 +77,7 @@ Status symbols:
 |---|---|
 | Balance data (SMOTETomek) | 🟩 |
 | Data sampler | 🟦 |
-| Split training data | 🟦 |
+| Split data | 🟦 |
 
 
 ## Prediction
@@ -86,26 +86,22 @@ Status symbols:
 |---|---|
 | Fuzzy overlay | 🟩 |
 | Weights of evidence | 🟩 |
-| MLP (multilayer perceptron) | 🟦 |
+| MLP (multilayer perceptron, regr+cls) | 🟦 |
 | CNN (convolutional neural networks) with sliding windows | 🟦 |
 | Logistic regression | 🟦 |
 | Random forest (regr+cls) | 🟦 |
 | Gradient boosting (regr+csl) | 🟦 |
-| (tune model parameters / optimize model) | 🟦 |
 
 
-## Validation
+## Evaluation
 
 | Tool | Status |
 |---|---|
 | AUC | 🟩 |
-| Plot ROC curve | 🟩 |
-| Plot success rate | 🟩 |
-| Plot confusion matrix | 🟩 |
-| Regression metrics | 🟦 |
-| Classification metrics | 🟦 |
+| ROC curve plot | 🟩 |
+| Success rate plot | 🟩 |
+| Confusion matrix and plot | 🟩 |
 | PA plot | 🟩 |
 | Uncertainty estimation | 🟦 |
 | NN model performance estimation | 🟦 |
 | Plot loss function | 🟥  |
-| Hyperparameter selection/optimizaton | 🟦 |
