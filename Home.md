@@ -68,7 +68,7 @@ Status symbols:
 | Z-score normalize | 🟩 |
 | Clip transform | 🟩 |
 | One-hot encode | 🟩 |
-| CoDa | 🟦 |
+| CoDa | 🟩 |
 
 
 ## Training data tools
@@ -77,7 +77,7 @@ Status symbols:
 |---|---|
 | Balance data (SMOTETomek) | 🟩 |
 | Data sampler | 🟦 |
-| Split data | 🟦 |
+| Split data | 🟩 |
 
 
 ## Prediction
@@ -88,9 +88,9 @@ Status symbols:
 | Weights of evidence | 🟩 |
 | MLP (multilayer perceptron, regr+cls) | 🟦 |
 | CNN (convolutional neural networks) with sliding windows | 🟦 |
-| Logistic regression | 🟦 |
-| Random forest (regr+cls) | 🟦 |
-| Gradient boosting (regr+csl) | 🟦 |
+| Logistic regression | 🟩 |
+| Random forest (regr+cls) | 🟩 |
+| Gradient boosting (regr+csl) | 🟩 |
 
 
 ## Evaluation
