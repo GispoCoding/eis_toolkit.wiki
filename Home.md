@@ -15,11 +15,12 @@ Status symbols:
 | Snap raster | 🟩 |  
 | Window raster | 🟩 |  
 | Unify rasters | 🟩 |  
-| Surface derivatives | 🟦 |  
+| Surface derivative tools | 🟩 |  
 | Extract values from raster | 🟩 |  
 | Reclassify raster | 🟦 |  
 | Create constant raster | 🟩 |  
 | Unique conditions grid | 🟩 |  
+| Smoothing/filter tools | 🟩 | 
 | Distance to anomaly | 🟦 | 
 
 
@@ -32,7 +33,7 @@ Status symbols:
 | Interpolation - kriging | 🟩 |
 | Density computation | 🟩 |
 | Distance computation | 🟩 |
-| Calculate geometry | 🟦 |
+| Calculate geometry | 🟩 |
 | Extract shared lines | 🟩 |
 | Cell-based association | 🟩 |
 | Rasterize | 🟩 |
@@ -43,7 +44,7 @@ Status symbols:
 | Tool | Status |
 |---|---|
 | PCA | 🟩 |
-| Autoencoder | 🟦 |
+| Autoencoder CNN for image segmentation| 🟦 |
 | SOM | 🟦 |
 | Mahalanobis similarity | 🟦 |
 | Mini-Unet | 🟦 |
@@ -55,6 +56,7 @@ Status symbols:
 | Basic plots (scatter, line, bar, hist, kde, ecdf, heatmap, pairplot, regrplot) | 🟩 |
 | Parallel coordinates plot | 🟩 |
 | Feature importance | 🟩 |
+| Local Moran's I | 🟦 |
 
 
 ## Data transformations
@@ -68,7 +70,7 @@ Status symbols:
 | Z-score normalize | 🟩 |
 | Clip transform | 🟩 |
 | One-hot encode | 🟩 |
-| CoDa | 🟩 |
+| CoDa transformations | 🟩 |
 
 
 ## Training data tools
@@ -86,11 +88,14 @@ Status symbols:
 |---|---|
 | Fuzzy overlay | 🟩 |
 | Weights of evidence | 🟩 |
-| MLP (multilayer perceptron, regr+cls) | 🟦 |
+| MLP (multilayer perceptron, regr+cls) | 🟩 |
+| Probabilistic MLP classifier | 🟦 |
 | CNN (convolutional neural networks) with sliding windows | 🟦 |
 | Logistic regression | 🟩 |
 | Random forest (regr+cls) | 🟩 |
 | Gradient boosting (regr+csl) | 🟩 |
+| U-net | 🟦 |
+| Mini U-net | 🟦 |
 
 
 ## Evaluation
