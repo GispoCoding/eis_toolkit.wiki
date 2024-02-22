@@ -17,7 +17,7 @@ Status symbols:
 | Unify rasters | 🟩 |  
 | Surface derivative tools | 🟩 |  
 | Extract values from raster | 🟩 |  
-| Reclassify raster | 🟦 |  
+| Reclassify | 🟩 |  
 | Create constant raster | 🟩 |  
 | Unique conditions grid | 🟩 |  
 | Smoothing/filter tools | 🟩 | 
@@ -56,7 +56,7 @@ Status symbols:
 | Basic plots (scatter, line, bar, hist, kde, ecdf, heatmap, pairplot, regrplot) | 🟩 |
 | Parallel coordinates plot | 🟩 |
 | Feature importance | 🟩 |
-| Local Moran's I | 🟦 |
+| Local Moran's I | 🟩 |
 
 
 ## Data transformations
