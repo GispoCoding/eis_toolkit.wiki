@@ -21,7 +21,7 @@ Status symbols:
 | Create constant raster | 🟩 |  
 | Unique conditions grid | 🟩 |  
 | Smoothing/filter tools | 🟩 | 
-| Distance to anomaly | 🟦 | 
+| Distance to anomaly | 🟩 | 
 
 
 ## Vector processing
@@ -108,5 +108,4 @@ Status symbols:
 | Confusion matrix and plot | 🟩 |
 | PA plot | 🟩 |
 | Uncertainty estimation | 🟦 |
-| NN model performance estimation | 🟦 |
-| Plot loss function | 🟥  |
+| NN model training performance plots (accuracy and loss) | 🟦 |
