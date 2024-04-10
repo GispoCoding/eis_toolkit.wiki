@@ -108,4 +108,4 @@ Status symbols:
 | Confusion matrix and plot | 🟩 |
 | PA plot | 🟩 |
 | Uncertainty estimation | 🟦 |
-| NN model training performance plots (accuracy and loss) | 🟦 |
+| NN model training performance plots (accuracy and loss) | 🟩 |
