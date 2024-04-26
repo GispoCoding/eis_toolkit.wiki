@@ -47,7 +47,6 @@ Status symbols:
 | Autoencoder CNN for image segmentation| 🟦 |
 | SOM | 🟦 |
 | Mahalanobis similarity | 🟦 |
-| Mini-Unet | 🟦 |
 | Generative adversial network | 🟦 |
 | K-means clustering | 🟩 |
 | DBSCAN | 🟩 |
@@ -102,10 +101,17 @@ Status symbols:
 
 | Tool | Status |
 |---|---|
-| AUC | 🟩 |
-| ROC curve plot | 🟩 |
-| Success rate plot | 🟩 |
-| Confusion matrix and plot | 🟩 |
-| PA plot | 🟩 |
-| Uncertainty estimation | 🟦 |
-| NN model training performance plots (accuracy and loss) | 🟩 |
+| Calculate base metrics | 🟩 |
+| Summarize label metrics for binary classifier | 🟩 |
+| Summarize probability metrics for binary classifier | 🟩 |
+| Plot ROC curve | 🟩 |
+| Plot DET curve | 🟩 |
+| Plot precision-recall curve | 🟩 |
+| Plot calibration curve | 🟩 |
+| Plot distribution of predicted probabilities | 🟩 |
+| Plot confusion matrix | 🟩 |
+| Plot neural network training accuracy | 🟩 |
+| Plot neural network training loss | 🟩 |
+| Plot prediction area curves | 🟩 |
+| Plot rate curve | 🟩 |
+| Score model (accuracy, precision, recall, F1, MAE, MSE, RMSE, R2) | 🟩 |
