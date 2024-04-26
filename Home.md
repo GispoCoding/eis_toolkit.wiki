@@ -44,10 +44,6 @@ Status symbols:
 | Tool | Status |
 |---|---|
 | PCA | 🟩 |
-| Autoencoder CNN for image segmentation| 🟦 |
-| SOM | 🟦 |
-| Mahalanobis similarity | 🟦 |
-| Generative adversial network | 🟦 |
 | K-means clustering | 🟩 |
 | DBSCAN | 🟩 |
 | Descriptive statistics | 🟩 |
@@ -56,6 +52,10 @@ Status symbols:
 | Parallel coordinates plot | 🟩 |
 | Feature importance | 🟩 |
 | Local Moran's I | 🟩 |
+| Autoencoder CNN for image segmentation| 🟦 |
+| SOM | 🟦 |
+| Mahalanobis similarity | 🟦 |
+| Generative adversial network | 🟦 |
 
 
 ## Data transformations
@@ -77,8 +77,8 @@ Status symbols:
 | Tool | Status |
 |---|---|
 | Balance data (SMOTETomek) | 🟩 |
-| Data sampler | 🟦 |
 | Split data | 🟩 |
+| Data sampler | 🟦 |
 
 
 ## Prediction
@@ -87,12 +87,12 @@ Status symbols:
 |---|---|
 | Fuzzy overlay | 🟩 |
 | Weights of evidence | 🟩 |
-| MLP (multilayer perceptron, regr+cls) | 🟩 |
-| Probabilistic MLP classifier | 🟦 |
-| CNN (convolutional neural networks) with sliding windows | 🟦 |
 | Logistic regression | 🟩 |
 | Random forest (regr+cls) | 🟩 |
 | Gradient boosting (regr+csl) | 🟩 |
+| MLP (multilayer perceptron, regr+cls) | 🟩 |
+| Probabilistic MLP classifier | 🟦 |
+| CNN (convolutional neural networks) with sliding windows | 🟦 |
 | U-net | 🟦 |
 | Mini U-net | 🟦 |
 
