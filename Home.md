@@ -5,6 +5,8 @@ Status symbols:
 * 🟦 = In process / in review
 * 🟥 = Not yet started
 
+For a more detailed set of included tools / functions and their documentation, check the [documentation site](https://gispocoding.github.io/eis_toolkit/).
+
 ## Raster processing
 
 | Tool | Status |
