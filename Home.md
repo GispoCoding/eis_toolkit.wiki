@@ -39,6 +39,7 @@ For a more detailed set of included tools / functions and their documentation, c
 | Extract shared lines | 🟩 |
 | Cell-based association | 🟩 |
 | Rasterize | 🟩 |
+| Proximity computation | 🟦 |
 
 
 ## Exploratory analyses
@@ -54,10 +55,6 @@ For a more detailed set of included tools / functions and their documentation, c
 | Parallel coordinates plot | 🟩 |
 | Feature importance | 🟩 |
 | Local Moran's I | 🟩 |
-| Autoencoder CNN for image segmentation| 🟦 |
-| SOM | 🟦 |
-| Mahalanobis similarity | 🟦 |
-| Generative adversial network | 🟦 |
 
 
 ## Data transformations
@@ -93,10 +90,7 @@ For a more detailed set of included tools / functions and their documentation, c
 | Random forest (regr+cls) | 🟩 |
 | Gradient boosting (regr+csl) | 🟩 |
 | MLP (multilayer perceptron, regr+cls) | 🟩 |
-| Probabilistic MLP classifier | 🟦 |
-| CNN (convolutional neural networks) with sliding windows | 🟦 |
-| U-net | 🟦 |
-| Mini U-net | 🟦 |
+| BNN | 🟦 |
 
 
 ## Evaluation
