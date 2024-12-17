@@ -24,7 +24,7 @@ For a more detailed set of included tools / functions and their documentation, c
 | Unique conditions grid | 🟩 |  
 | Smoothing/filter tools | 🟩 | 
 | Distance to anomaly | 🟩 | 
-
+| Proximity to anomaly | 🟩 | 
 
 ## Vector processing
 
@@ -39,7 +39,7 @@ For a more detailed set of included tools / functions and their documentation, c
 | Extract shared lines | 🟩 |
 | Cell-based association | 🟩 |
 | Rasterize | 🟩 |
-| Proximity computation | 🟦 |
+| Proximity computation | 🟩 |
 
 
 ## Exploratory analyses
