@@ -77,6 +77,8 @@ For a more detailed set of included tools / functions and their documentation, c
 |---|---|
 | Balance data (SMOTETomek) | 🟩 |
 | Split data | 🟩 |
+| Raster to points | 🟩 |
+| Generate negatives | 🟩 |
 | Data sampler | 🟦 |
 
 
